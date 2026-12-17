@@ -11,4 +11,4 @@ Copy this row into the table of the matching folder (`skills/`, `tools/`, `plugi
 - 🟡 Open core / source-available — open SDK/spec but a hosted or paid platform, or a non-OSI license (ELv2, Sustainable Use, BSL)
 - 🔴 Closed source — proprietary product or API
 
-**Images:** save screenshots in `../assets/ecosystem/` and link them relatively, e.g. `![demo](../../assets/ecosystem/my-tool.png)`.
+**Images:** save screenshots in `../assets/` and link them relatively, e.g. `![demo](../../assets/my-tool.png)`.
